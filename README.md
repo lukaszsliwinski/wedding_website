@@ -2,7 +2,7 @@
 
 **[www.wedding.lukaszsliwinski.pl](https://www.wedding.lukaszsliwinski.pl)**
 
-![Screenshot of the website landing section](public/screen.jpg)
+![Screenshot of the website landing section](public/opengraph-image.jpg)
 
 ## About the project
 
